@@ -266,9 +266,7 @@ document.addEventListener("click",function(e){
   var cp=t.closest("[data-copy]");if(cp){var v=cp.getAttribute("data-copy");try{navigator.clipboard.writeText(v).then(function(){toast("Copied: "+v)},function(){toast(v)})}catch(x){toast(v)}return}
   var a=t.closest("[data-a]");if(a){var act=a.getAttribute("data-a");
     if(act==="follow"){a.textContent=a.textContent==="Follow"?"\u2713 Following":"Follow";return}
-    if(act==="newdis"){toast("This is a read-only portfolio demo.");return}
-    if(act==="edit-job")editJob(a.getAttribute("data-id"));
-    if(act==="edit-skill")editSkill(+a.getAttribute("data-id"));
+    if(act==="newdis"||act==="edit-job"||act==="edit-skill"){toast("This is a read-only portfolio demo.");return}
     if(act==="close")closeModal();
   }
 });
