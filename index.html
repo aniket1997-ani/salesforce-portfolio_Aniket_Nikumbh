@@ -240,7 +240,7 @@ function vSkill(id){
   '<aside><div class="card"><div class="rl-h">Related Skills <span class="n">('+rel.length+')</span></div>'+(rel.length?rel.map(function(x){return '<div class="rl-i"><a href="#skill-'+x.id+'">'+esc(x.name)+'</a><small>'+x.prof+'</small></div>'}).join(""):'<div class="empty">No related skills</div>')+'</div></aside></div>';
 }
 function vContacts(){
-  app.innerHTML=ph("CD","#3BA755","Contact Details","All Contact Details &#9660;",'<a class="btn brand dl" href="Aniket_Nikumbh_Resuxme.pdf" download="Aniket_Nikumbh_Resume.pdf">&#11015; Download Resume</a>')+
+  app.innerHTML=ph("CD","#3BA755","Contact Details","All Contact Details &#9660;",'<a class="btn brand dl" href="Aniket_Nikumbh_Resume.pdf" download="Aniket_Nikumbh_Resume.pdf">&#11015; Download Resume</a>')+
   '<div class="cgrid">'+contacts.map(function(c){return '<div class="cc"><div class="oicon" style="background:'+c.bg+'">'+c.ic+'</div><div style="min-width:0"><div style="font-size:11px;color:var(--weak)">'+c.ch+'</div><a style="font-weight:600;word-break:break-all" href="'+c.link+'" target="_blank" rel="noopener">'+esc(c.val)+'</a></div><button class="cpy" data-copy="'+esc(c.val)+'">Copy</button></div>'}).join("")+'</div>'+
   '<table><thead><tr><th>Label</th><th>Channel</th><th>Value</th><th class="hide-m">Link</th></tr></thead><tbody>'+contacts.map(function(c){return '<tr><td>'+c.label+'</td><td>'+c.ch+'</td><td>'+esc(c.val)+'</td><td class="hide-m"><a href="'+c.link+'" target="_blank" rel="noopener">'+esc(c.link.replace(/^(tel:|mailto:|https:\/\/)/,""))+'</a></td></tr>'}).join("")+'</tbody></table></div>';
 }
